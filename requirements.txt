@@ -1,0 +1,10 @@
+pinecone
+streamlit
+pinecone-client
+agentic-doc
+google-generativeai
+python-dotenv
+textwrap3
+Pillow
+PyPDF2
+requests
